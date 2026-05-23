@@ -1,0 +1,6 @@
+const correctAnswer = document.getElementById("correctAnswer");
+const feedback = document.getElementById("feedback");
+
+correctAnswer.addEventListener("click", function () {
+    feedback.style.display = "block";
+});

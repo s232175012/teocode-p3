@@ -1,0 +1,208 @@
+/* L. Tiyo | 232175012 */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Verdana, sans-serif;
+    background-color:#fbe8a6;
+}
+
+p{
+    margin:0.5em 0;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+}
+
+header{
+    background-color:floralwhite;
+    margin-bottom:0.5em;
+}
+
+h1{
+    text-align:center;
+    color:#f4a261;
+    margin:1em 0;
+}
+
+h2{
+    text-align:center;
+    font-style:italic;
+    color:#6b4226;
+}
+
+nav{
+    text-align:center;
+    padding:0.5em;
+    margin:0.5em 0;
+    border-top:1px solid #a8c686;
+    border-bottom:1px solid #a8c686;
+}
+
+.menu{
+    list-style:none;
+}
+
+.menu li{
+    display:inline;
+    margin-right:2em;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#e76f51;
+}
+
+.menu a:hover{
+    color:#f4a261;
+}
+
+.main-section{
+    display:flex;
+}
+
+.left-text,
+.right-text{
+    width:25%;
+}
+
+.middle-table{
+    width:50%;
+    text-align:center;
+}
+
+table{
+    margin:auto;
+    border-collapse:collapse;
+}
+
+table th,
+table td{
+    border:1px solid #a8c686;
+    padding:0.5em;
+}
+
+table th{
+    font-weight:bold;
+    text-align:center;
+}
+
+.highlight{
+    font-style:italic;
+    color:#e76f51;
+}
+
+.sub-main{
+    display:flex;
+    align-items:center;
+    margin-top:1em;
+}
+
+.image-section,
+.right-content{
+    width:50%;
+    text-align:center;
+}
+
+.image-section img{
+    width:80%;
+    border:3px solid #a8c686;
+    margin:1em;
+}
+
+.right-content{
+    padding:1.5em;
+}
+
+.right-content a{
+    display:block;
+    text-decoration:none;
+    color:#e76f51;
+    margin-top:0.5em;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.recipe-block{
+    width:30%;
+    min-width:30%;
+    text-align:center;
+}
+
+.recipe-block img{
+    width:100%;
+    height:375px;
+    padding:1.5em;
+}
+
+.recipe-block img:hover{
+    border:1px solid #a8c686;
+    padding:2.5em;
+    background-color:floralwhite;
+}
+
+footer{
+    text-align:center;
+    font-weight:bold;
+    font-size:70%;
+    margin-top:1em;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.4em;
+    margin: 0.1em;
+}
+
+nav a.active {
+    font-weight: bold;
+    color: floralwhite;
+}
+
+.tooltip .tooltiptext {
+    visibility: hidden;
+    width: 260px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    border-radius: 6px;
+    padding: 10px;
+
+    position: absolute;
+    z-index: 1;
+
+    bottom: 125%;
+    left: 50%;
+    margin-left: -130px;
+
+    font-size: 14px;
+}
+
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+
+.recipe-frame {
+    padding: 2em;
+}
+
+.recipe-frame legend {
+    color: #6b4226;
+    font-weight: bold;
+}
+
+#feedback {
+    display: none;
+    color: green;
+}
